@@ -63,6 +63,7 @@ We are constantly improving **md-to.com**. If you have feedback or feature reque
   * **Feedback:** Reach out via the [Issues Page](https://github.com/markdown-converter/md-to.com/issues).
   * **Contributions:** Found a bug? Open an issue in this repository.
   * **Spread the word:** If this tool helped you, please ⭐ this repo\!
+  * **Community project:** [BaZi Brief](https://bazibrief.com) — a zero-login BaZi chart calculator and paid brief with long-form PDF reports.
 
 -----
 
